@@ -1,0 +1,61 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+
+  provider  = "postgresql"
+
+  // DATABASE_URL for connection pooling (used by the app)
+
+  url       = env("DATABASE_URL")
+
+  // DIRECT_URL for migrations and db push (bypasses the pooler)
+
+  directUrl = env("DIRECT_URL")
+
+}
+
+// Multilingual content is stored as JSON: { "en": "...", "ar": "..." }
+
+model GalleryItem {
+  id          String   @id @default(cuid())
+  type        String   // "IMAGE" or "VIDEO"
+  url         String   // URL to GCS or external host
+  thumbnailUrl String? // Optional thumbnail for videos
+  title       Json?    // Multilingual title
+  description Json?    // Multilingual description
+  category    String   // e.g., "Historical", "Event", "Community"
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model Registration {
+  id               String   @id @default(cuid())
+  fullName         String
+  email            String?
+  phone            String
+  
+  // Demographics
+  gender           String   // "MALE", "FEMALE"
+  dateOfBirth      DateTime
+  nationality      String
+  residenceCountry String   // Country of Residence
+  
+  // Logistics & Preferences
+  passportNumber   String?
+  packageType      String
+  roomPreference   String?  // "SINGLE", "DOUBLE", "SHARED"
+  mealPlan         String?  // "STANDARD", "PREMIUM", "GOURMET"
+  dietaryNeeds     String?
+  transportType    String?  // "SHUTTLE", "PRIVATE"
+  flightNumber     String?
+  arrivalDate      DateTime?
+  
+  status           String   @default("PENDING")
+  ticketUrl        String?  // URL to the generated PDF ticket
+  createdAt        DateTime @default(now())
+}

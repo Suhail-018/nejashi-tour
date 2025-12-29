@@ -1,0 +1,646 @@
+{
+  "nav": {
+    "home": "Home",
+    "registration": "Registration",
+    "itinerary": "Itinerary",
+    "logistics": "Logistics",
+    "about": "About Us",
+    "registerBtn": "Register Now",
+    "services": {
+      "title": "Services",
+      "explore": "Explore Najashi",
+      "viewAll": "View All",
+      "ready": "Ready to join the tour?",
+      "secure": "Secure your spot for the 2025 spiritual season.",
+      "items": {
+        "itinerary": {
+          "title": "Itinerary Planning",
+          "desc": "Carefully curated 3-day spiritual and historical journey."
+        },
+        "security": {
+          "title": "Travel Security",
+          "desc": "Comprehensive safety protocols and ground coordination."
+        },
+        "archive": {
+          "title": "Historical Archive",
+          "desc": "Deep dive into the First Hijra and the legacy of Najashi."
+        },
+        "group": {
+          "title": "Group Coordination",
+          "desc": "Special arrangements for families and academic groups."
+        },
+        "guidance": {
+          "title": "Spiritual Guidance",
+          "desc": "Scholarly presence and guided meditation sessions."
+        },
+        "support": {
+          "title": "24/7 Support",
+          "desc": "On-ground assistance throughout your entire stay."
+        }
+      }
+    }
+  },
+  "hero": {
+    "title": "The Gateway to",
+    "highlight": "Al-Najashi",
+    "subtitle": "Experience the historical importance of the First Hijra through spiritual growth, cultural discovery, and community.",
+    "bookBtn": "Book Journey",
+    "location": "Location",
+    "tourDate": "Tour Date",
+    "attendance": "Attendance"
+  },
+  "stats": {
+    "title": "Bridging History",
+    "highlight": "& Spirituality",
+    "desc": "Najashi Tour facilitates a profound connection to the legacy of the First Hijra. We guide our guests through the sacred grounds of the Al-Najashi Mosque, ensuring a journey that honors the region's unique heritage.",
+    "years": "Years of History",
+    "program": "Intensive Program",
+    "peace": "Peace of Mind",
+    "days": " Days",
+    "guestRated": "Guest Rated"
+  },
+  "itinerary": {
+    "title": "3-Day Interactive Itinerary",
+    "subtitle": "A structured journey designed for spiritual impact and logistical ease.",
+    "fullSchedule": "Full Schedule",
+    "fullDay": "Full Day Program",
+    "day1": {
+      "title": "Arrival & Mekelle City",
+      "desc": "Airport pickup, hotel check-in, and an evening cultural briefing."
+    },
+    "day2": {
+      "title": "Al-Najashi Visit & Main Event",
+      "desc": "The spiritual core: Visiting the mosque, tombs, and participating in workshops."
+    },
+    "day3": {
+      "title": "Reflection & Departure",
+      "desc": "Closing ceremony, final spiritual reflections, and airport transfers."
+    },
+    "journeySchedule": "Journey Schedule",
+    "journeySubtitle": "Our carefully curated 3-day itinerary balances spiritual reflection, historical education, and cultural exploration.",
+    "dayButton": "Day ",
+    "events": [
+      {
+        "id": 1,
+        "items": [
+          {
+            "time": "08:00 AM",
+            "title": "Arrival at Alula Aba Nega Airport",
+            "desc": "VIP reception and transfer to Mekelle city center.",
+            "icon": "Plane"
+          },
+          {
+            "time": "10:00 AM",
+            "title": "Hotel Check-in & Refresh",
+            "desc": "Settling into premium accommodation with welcome refreshments.",
+            "icon": "Coffee"
+          },
+          {
+            "time": "02:00 PM",
+            "title": "Mekelle City Tour",
+            "desc": "Guided tour of historical landmarks and cultural sites.",
+            "icon": "MapPin"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "items": [
+          {
+            "time": "07:00 AM",
+            "title": "Departure to Negash",
+            "desc": "Scenic drive to the historical site of Al-Najashi.",
+            "icon": "Bus"
+          },
+          {
+            "time": "09:00 AM",
+            "title": "Mosque Visit & Prayer",
+            "desc": "Guided tour of the mosque and congregational prayer.",
+            "icon": "Star"
+          },
+          {
+            "time": "12:00 PM",
+            "title": "Lunch & Networking",
+            "desc": "Traditional lunch with local community leaders.",
+            "icon": "Utensils"
+          },
+          {
+            "time": "02:00 PM",
+            "title": "Wukro Museum Visit",
+            "desc": "Exploring the archaeological treasures of Wukro.",
+            "icon": "BookOpen"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "items": [
+          {
+            "time": "09:00 AM",
+            "title": "Closing Ceremony",
+            "desc": "Final reflections and certificate distribution.",
+            "icon": "Award"
+          },
+          {
+            "time": "12:00 PM",
+            "title": "Airport Transfer",
+            "desc": "Departure assistance and farewell.",
+            "icon": "Plane"
+          }
+        ]
+      }
+    ],
+    "speakersTitle": "Guest Speakers",
+    "speakers": [],
+    "highlightsTitle": "Event Highlights",
+    "highlights": [
+      "Interactive Workshops at the Tomb Site",
+      "Guided History Tour of Mekelle Palace",
+      "Night of Reflection & Poetry (Dhikr)",
+      "Certificate Ceremony & Group Dinner"
+    ]
+  },
+  "services": {
+    "title": "Core Tour Services",
+    "subtitle": "The functional heart of Najashi Tour, managing every aspect of your spiritual logistics.",
+    "registration": "Registration Portal",
+    "registrationDesc": "Secure and simple registration for all attendees, including ID and contact management.",
+    "hotel": "Hotel Integration",
+    "hotelDesc": "Partnered with top hotels in Mekelle to offer single, double, and suite accommodations.",
+    "shuttle": "Travel Coordinator",
+    "shuttleDesc": "Flight registration and coordinated airport shuttles for a seamless arrival experience."
+  },
+  "steps": {
+    "title": "How to Join the Journey?",
+    "subtitle": "Follow these simple steps to secure your place in the Al-Najashi spiritual tour.",
+    "step1Title": "Register Info",
+    "step1Desc": "Submit your personal and passport details for the tour.",
+    "step2Title": "Select Stay",
+    "step2Desc": "Choose your preferred hotel and room type in Mekelle.",
+    "step3Title": "Logistics Link",
+    "step3Desc": "Provide flight details for airport shuttle scheduling.",
+    "step4Title": "Final Confirmation",
+    "step4Desc": "Receive your digital event pass and attendee guide."
+  },
+  "guidance": {
+    "title": "Attendee Guide & Resources",
+    "subtitle": "Essential information to ensure your journey is as comfortable, respectful, and safe.",
+    "packing": "Packing List",
+    "packingItems": [
+      "Modest attire (long sleeves, long pants/skirts)",
+      "Light scarf for head covering (required inside mosque)",
+      "Comfortable walking shoes (for Mekelle city tours)",
+      "Sunscreen and a wide-brimmed hat"
+    ],
+    "etiquette": "Cultural Etiquette",
+    "etiquetteItems": [
+      "Remove shoes before entering Al-Najashi Mosque",
+      "Avoid loud conversations within the tomb areas",
+      "Greeting locals with 'Selam' is highly appreciated",
+      "Seek permission before photographing individuals"
+    ],
+    "safety": "Safety & Health",
+    "safetyItems": [
+      "Mekelle Weather: Sunny days (24°C), cool nights (10°C)",
+      "Emergency Contact: +251 34 440 9111",
+      "Drink bottled water only (provided by tour guides)",
+      "Stay with the group during evening city walks"
+    ],
+    "helpTitle": "Need Immediate Assistance?",
+    "helpDesc": "Our ground team in Mekelle is available 24/7 for all registered attendees.",
+    "whatsapp": "Contact via WhatsApp"
+  },
+  "testimonials": {
+    "title": "Voices from Al-Najashi",
+    "subtitle": "Discover how our travelers experienced the spiritual and cultural depth of our tours.",
+    "reviews": [
+      {
+        "name": "Ahmed K.",
+        "role": "Pilgrim",
+        "text": "A life-changing experience. The coordination was flawless and the spiritual workshops were deeply moving."
+      },
+      {
+        "name": "Dr. Zaynab",
+        "role": "Historian",
+        "text": "Najashi Tour balanced logistical efficiency with profound storytelling. Visiting the First Hijra site with such expert guidance was unforgettable."
+      },
+      {
+        "name": "Omar S.",
+        "role": "Attendee",
+        "text": "The airport shuttle and hotel booking were so smooth. I could focus entirely on the spiritual journey."
+      }
+    ]
+  },
+  "faq": {
+    "title": "Common Questions",
+    "subtitle": "Everything you need to know before your spiritual journey.",
+    "questions": [
+      {
+        "q": "Is Tigray safe for international tourists in 2025?",
+        "a": "Yes, the region is currently stable and welcoming visitors. Our tour paths are fully vetted by local security teams, and we provide 24/7 ground coordination."
+      },
+      {
+        "q": "What is the best time of year to visit Al-Najashi?",
+        "a": "Between October and March is ideal. The Tigray weather is pleasantly warm during the day and cool at night, with minimal rainfall."
+      },
+      {
+        "q": "Are there specific dress codes for the Mosque visit?",
+        "a": "Yes, modest attire is required. Men should wear long pants, and women should wear long sleeves and skirts/pants. We provide complimentary headscarves if needed."
+      },
+      {
+        "q": "Do you handle the E-Visa process?",
+        "a": "While we provide the official link and guidance, guests must apply for their own E-Visa. We provide a 'Letter of Invitation' upon successful registration to assist your application."
+      }
+    ]
+  },
+  "registration": {
+    "title": "Registration",
+    "checkout": "Secure Checkout",
+    "stepOf": "Step {step} of 4",
+    "identity": "Your Identity",
+    "fullName": "Full Name",
+    "whatsapp": "WhatsApp Number",
+    "stayDining": "Stay & Dining",
+    "roomType": "Select Room Type",
+    "privateRoom": "Private House/Room",
+    "singleOcc": "Single occupancy • +$150",
+    "sharedSuite": "Shared Suite",
+    "sharedOcc": "Shared occupancy • Included",
+    "mealPlan": "Select Meal Plan",
+    "logistics": "Logistics & Transport",
+    "flightNum": "Flight Number",
+    "arrivalTime": "Arrival Time",
+    "transUpgrade": "Transport Upgrade",
+    "groupShuttle": "Group Shuttle",
+    "luxuryCoach": "Luxury Coordinated Coach • Included",
+    "privateSUV": "Private SUV",
+    "dedicatedChauffeur": "Dedicated Chauffeur • +$80",
+    "finalReview": "Final Review",
+    "total": "Total",
+    "secureTrans": "100% Secure Transaction",
+    "securePower": "Encryption powered by Najashi Pay Gateway",
+    "back": "Back",
+    "cancel": "Cancel",
+    "next": "Next Step",
+    "pay": "Pay ${total}.00",
+    "confirmed": "Booking Confirmed!",
+    "peaceUpon": "Peace be upon you, {name}! Your spiritual journey is officially coordinated.",
+    "download": "Download Ticket",
+    "returnHome": "Return to Home",
+    "passHeader": "NAJASHI PASS",
+    "passSub": "OFFICIAL REGISTRATION • 2025",
+    "passId": "PASS ID",
+    "traveler": "Traveler",
+    "flightData": "Flight Data",
+    "stayAlloc": "Stay Allocation",
+    "pickupReady": "PICKUP READY",
+    "showCode": "Show this code to the shuttle team at terminal exit."
+  },
+  "logistics": {
+    "travelCoordination": "Travel Coordination Hub",
+    "travelCoordinationDesc": "From the moment you touch down at Alula Aba Nega Airport, our logistics team ensures your journey to the sacred site of Al-Najashi is seamless and safe.",
+    "updateFlightInfo": "Update Your Flight Info",
+    "airportPickup": "Airport Pickup Service",
+    "shuttleDesc": "Our \"Najashi Express\" shuttles run dedicated routes between Mekelle Airport and our partner hotels.",
+    "morningSlot": "Morning Slot",
+    "afternoonSlot": "Afternoon Slot",
+    "eveningSlot": "Evening Slot",
+    "active": "Active",
+    "limited": "Limited",
+    "localTransport": "Local Transportation",
+    "contractTaxis": "Contract Taxis",
+    "contractTaxisDesc": "Blue and white taxis are the standard for city movement. Always agree on fare first.",
+    "tourBuses": "Najashi Tour Buses",
+    "tourBusesDesc": "We provide air-conditioned private coaches for all registered attendees on Day 2.",
+    "visaInfo": "Visa Information",
+    "visaInfoDesc": "International visitors require an E-Visa. Apply at least 10 days before departure.",
+    "e_visaPortal": "Official E-Visa Portal",
+    "safetyProtocols": "Safety Protocols",
+    "drivers": "Verified professional drivers.",
+    "gps": "GPS tracked tour buses.",
+    "firstAid": "On-board first aid kits."
+  },
+  "footer": {
+    "desc": "Experience the historical importance of the First Hijra and discover the cultural treasures of the Tigray region.",
+    "resources": "Resources",
+    "explore": "Explore",
+    "support": "Contact Support",
+    "experience": "Experience",
+    "mosque": "Al-Najashi Mosque",
+    "tombs": "Ancient Tombs",
+    "culture": "Mekelle Culture",
+    "circle": "Join Our Circle",
+    "subscribe": "Subscribe to receive spiritual guides and seasonal tour updates.",
+    "emailPlaceholder": "Email address",
+    "secure": "Secure Data Processing",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookies": "Cookies"
+  },
+  "about": {
+    "hero": {
+      "tag": "Our Story",
+      "title": "Preserving the Legacy of",
+      "highlight": "Najashi",
+      "desc": "We are dedicated to bridging the gap between historical heritage and modern spirituality, offering travelers a profound connection to the First Hijra."
+    },
+    "mission": {
+      "title": "Our Mission",
+      "desc": "To facilitate authentic spiritual journeys that honor the history of the Sahaba and the hospitality of King Najashi."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "desc": "To be the world's leading gateway for religious and cultural tourism in the Tigray region and across Ethiopia."
+    },
+    "community": {
+      "title": "Community",
+      "desc": "Supporting local development in Negash through sustainable tourism and community-driven initiatives."
+    },
+    "legacy": {
+      "title": "The Najashi Legacy",
+      "subtitle": "\"A King in whose presence no one is wronged.\"",
+      "year1": "615 AD",
+      "event1": "The First Hijra",
+      "desc1": "The Prophet's companions migrate to Abyssinia, seeking refuge from persecution in Makkah.",
+      "year2": "1400+ Yrs",
+      "event2": "Spiritual Beacon",
+      "desc2": "The Al-Najashi Mosque stands as a testament to early Islamic presence in Africa.",
+      "year3": "2025",
+      "event3": "Najashi Tour",
+      "desc3": "Continuing the tradition of welcoming guests to the sacred land of the first migration."
+    },
+    "team": {
+      "title": "Meet the Curators",
+      "subtitle": "The team behind your spiritual logistics.",
+      "role": "Tour Coordinator",
+      "member": "Team Member"
+    },
+    "contact": {
+      "title": "Get in Touch",
+      "desc": "Have questions about the tour? Our team is available 24/7 to assist you.",
+      "call": "Call Us",
+      "email": "Email Us",
+      "office": "Office",
+      "officeLoc": "Mekelle, Tigray, Ethiopia",
+      "form": {
+        "name": "Name",
+        "email": "Email",
+        "subject": "Subject",
+        "message": "Message",
+        "placeholderName": "John Doe",
+        "placeholderEmail": "john@example.com",
+        "placeholderSubject": "Tour Inquiry",
+        "placeholderMessage": "How can we help you?",
+        "send": "Send Message"
+      }
+    },
+    "attribute1": {
+      "bismillah": "In the Name of Allah, the Most Gracious, the Most Merciful",
+      "anniversary": "1500 Years Since the Birth of the Prophet",
+      "title": "Al-Najashi (Ashama ibn Abjar)",
+      "point1": "A King who sheltered the immigrants",
+      "point2": "Honored by Allah with Islam and an eternal spiritual status",
+      "point3": "Visiting his shrine connects history with faith, invoking the values of justice and mercy he embodied in Abyssinia",
+      "point4": "The Prophet ﷺ and his Companions performed the Absentee Funeral Prayer for him"
+    },
+    "attribute2": {
+      "hadith_intro": "The Messenger of Allah ﷺ said:",
+      "hadith_quote": "“In it is a king in whose presence no one is wronged, and it is a land of truth.”",
+      "migration_desc": "So the migration to Abyssinia was the first migration in Islam, and they were embraced by",
+      "king_name": "King Al-Najashi Ashama ibn Abjar, may Allah have mercy on him",
+      "legacy_desc": "He sheltered them and honored them until Abyssinia was named the Land of Faith and Justice"
+    },
+    "attribute3": {
+      "title": "Al-Najashi (Ashama ibn Abjar)",
+      "desc": "When he heard the Quran from Ja'far ibn Abi Talib, he wept until his beard was wet."
+    },
+    "why_visit": {
+      "title": "Why Do We Visit Al-Najashi?",
+      "point1": {
+        "title": "Remembering the First Hijra",
+        "desc": "His visit reminds us of the first land where Islam was supported outside the Peninsula."
+      },
+      "point2": {
+        "title": "Following Justice",
+        "desc": "Al-Najashi was a just ruler, so his visit reminds us of the morals of Muslim rulers."
+      },
+      "point3": {
+        "title": "The Bond of the Ummah",
+        "desc": "The shrine embraces the respect of Muslims and Christians locally; it is a visit of connection, not conflict."
+      },
+      "point4": {
+        "title": "A Living Spiritual Scene",
+        "desc": "His weeping upon hearing the Quran indicates the transcendence of acceptance and the life of the heart with the Truth."
+      }
+    },
+    "figures_section": {
+      "title": "Figures from the People of Abyssinia",
+      "subtitle": "Those who had an impact on the Prophetic Biography or the First Islamic Call",
+      "figures": {
+        "figure1": {
+          "name": "Arha ibn al-Najashi",
+          "desc": "Najashi sent his son Arha with thirty of his people to the Messenger of Allah ﷺ. They drowned in the sea, so the Prophet ﷺ named them the Martyrs of the Sea. Ibn al-Najashi was in a delegation of faith to Medina to pledge allegiance to the Prophet ﷺ, but he died by drowning, and the Prophet testified to his martyrdom."
+        },
+        "figure2": {
+          "name": "Abrahah (Umm al-Khayr)",
+          "desc": "She was the servant of al-Najashi. She embraced Islam and migrated to Medina. The Prophet ﷺ would visit her and say: 'She is a remnant of the people of the house of goodness.' She narrated hadiths from the Prophet ﷺ."
+        },
+        "figure3": {
+          "name": "Barakah (Umm Ayman)",
+          "desc": "The nanny of the Messenger of Allah ﷺ. She was Abyssinian. She embraced Islam early and migrated. The Prophet ﷺ said about her: 'Umm Ayman is my mother after my mother.' She witnessed Uhud and Khaybar."
+        },
+        "figure4": {
+          "name": "Bilal ibn Rabah",
+          "desc": "The Muezzin of the Messenger of Allah ﷺ. He was of Abyssinian origin. One of the first to embrace Islam and was tortured for it. He participated in Badr and all battles. The Prophet ﷺ testified that he heard his footsteps in Paradise."
+        },
+        "figure5": {
+          "name": "Wahshi ibn Harb",
+          "desc": "The killer of Hamza on the day of Uhud, then he embraced Islam and killed Musaylima the Liar on the day of Yamama. He said: 'I killed the best of people in my ignorance, and I killed the worst of people in my Islam.' He was skilled in throwing the spear."
+        },
+        "figure6": {
+          "name": "Dhu al-Mikhmar",
+          "desc": "The nephew of al-Najashi. He served the Prophet ﷺ. He narrated hadiths about the virtues of Abyssinia and the end of times."
+        }
+      }
+    }
+  },
+  "gallery": {
+    "tag": "Visual Archive",
+    "title": "Heritage Gallery",
+    "desc": "Immersive glimpses into the spiritual landscape and local life of the Tigray highlands."
+  },
+  "map": {
+    "title": "Interactive Route Map",
+    "subtitle": "Explore the key locations of your spiritual journey.",
+    "region": "Tigray Region",
+    "route": "Pilgrimage Route",
+    "dayHighlight": "Day {day} Highlight",
+    "viewDetails": "View Location Details"
+  },
+  "event": {
+    "title": "Profile of the Visit to Mawsim Sayyid al-Najashi",
+    "introduction": {
+      "occasion": "Commemoration of the anniversary of the passing of Sayyid al-Najashi.",
+      "objective": "Honoring the memory of the just king, Ashama ibn Abjar, the first to support the Islamic call outside the Arabian Peninsula, upon whom the Prophet ﷺ performed the absentee funeral prayer.",
+      "about": "He was the king of Abyssinia during the time of the Prophethood, known for his justice and wisdom. He welcomed the migrating Muslims and protected them from the oppression of Quraysh. His acceptance of Islam was based on insight and a pure nature."
+    },
+    "date": {
+      "gregorian": "December 30, 2025 – January 1, 2026",
+      "hijri": "12 Rajab 1447H",
+      "duration": "3 Days"
+    },
+    "goals": {
+      "title": "Season Objectives",
+      "items": [
+        "Reviving the memory of Sayyid al-Najashi and recalling the values of justice, support, and faith.",
+        "Enhancing scholarly and spiritual communication between scholars and Islamic institutions in Africa and the Islamic world.",
+        "Educating visitors and participants about the history of Islam in Abyssinia and the impact of the First Hijra.",
+        "Supporting da'wah and cultural initiatives in East Africa."
+      ]
+    },
+    "activities": {
+      "title": "Main Events",
+      "items": [
+        "The Scholarly Forum: Intellectual gatherings and lectures on the life of al-Najashi and the First Hijra.",
+        "Councils of Hadith & Isnad: Scholarly circles for the transmission of the noble chain of narration and Hadith sciences.",
+        "The Visit and Changing of the Kiswa: Visiting the shrine of Sayyid al-Najashi and changing the cloth covering of his tomb.",
+        "Nasheed Nights: Evenings of prophetic praise and dhikr, with participation from groups from various countries.",
+        "Spiritual Tourism: Trips to Islamic and historical sites in Abyssinia, including Negash and the city of Harar."
+      ]
+    },
+    "featured": {
+      "event1": {
+        "title": "The Scholarly Forum",
+        "desc": "Intellectual gatherings and lectures on the life of al-Najashi and the First Hijra.",
+        "category": "INTELLECTUAL GATHERING",
+        "quote": "Councils of Hadith & Isnad: Scholarly circles for the transmission of the noble chain of narration and Hadith sciences."
+      },
+      "event2": {
+        "title": "The Visit and Changing of the Kiswa",
+        "desc": "Visiting the shrine of Sayyid al-Najashi and changing the cloth covering of his tomb.",
+        "category": "SPIRITUAL CEREMONY",
+        "quote": "Nasheed Nights: Evenings of prophetic praise and dhikr, with participation from groups from various countries."
+      },
+      "event3": {
+        "title": "Spiritual Tourism",
+        "desc": "Trips to Islamic and historical sites in Abyssinia, including Negash and the city of Harar.",
+        "category": "HISTORICAL TOUR",
+        "quote": "Discovering the deep roots of Islam in the land of the First Hijra."
+      }
+    },
+    "scholars": {
+      "title": "Participating Scholars & Sheikhs",
+      "countries": [
+        {
+          "name": "Jordan",
+          "list": ["Sheikh Awn Al-Qaddoumi", "Sheikh Mundhir Mask", "Dr. Jihad Al-Kalouti"]
+        },
+        {
+          "name": "Yemen",
+          "list": ["Habib Salem Al-Junaidi"]
+        },
+        {
+          "name": "Ethiopia",
+          "list": ["Sheikh Mohammed ibn Mufti Raya", "Sheikh Adam Abdul Qader Johar", "Sheikh Mubarak ibn Sheikh Mohammed Awel", "Sheikh Sharif Al-Walani", "Sayyid Adel Al-Hariri", "Sheikh Habib Al-Habashi"]
+        },
+        {
+          "name": "Turkey",
+          "list": ["Sheikh Ibrahim Anar"]
+        }
+      ]
+    },
+    "locations": {
+      "title": "Key Locations",
+      "map_cta": "Map of Locations",
+      "items": [
+        {
+          "name": "Addis Ababa (Point of Arrival)",
+          "desc": "The capital where participants are received and the starting point for trips to Tigray and Harar."
+        },
+        {
+          "name": "Village of Negash - Tigray Region",
+          "desc": "Located in northern Ethiopia, it is one of the oldest regions in Africa to embrace Islam. It houses the famous Al-Najashi Mosque (one of the oldest in Africa), the shrine and tomb of Sayyid al-Najashi, and artifacts of the first migrants."
+        },
+        {
+          "name": "City of Harar",
+          "desc": "Located in eastern Ethiopia. Known as the 'City of Saints and Scholars' (with over 80 mosques), it was a prominent center for knowledge and spirituality, distinguished by its ancient Islamic architecture and famous walls."
+        }
+      ]
+    },
+    "pricing": {
+      "title": "Accommodation & Pricing",
+      "accommodation": "3 days in a hotel in Wukro (the town closest to the village of Sayyid al-Najashi).",
+      "services": "Reception from Mekelle Airport to the hotel, transportation between the hotel and the village of Sayyid al-Najashi, and breakfast.",
+      "rates_per_person": "Rates (per person):",
+      "triple": "Triple Room: $320",
+      "double": "Double Room: $340",
+      "single": "Single Room: $360"
+    },
+    "registration_info": {
+      "title": "For Registration & Inquiries",
+      "organizer": "Organized by: Ma'ather Organizing Tours.",
+      "contact_number": "Contact Number: 0090507 610 50 83.",
+      "code": "Code: MA3THER."
+    }
+  },
+  "itineraryPage": {
+    "programTitle": "Season Program",
+    "days": {
+      "day1": {
+        "day": "Tuesday",
+        "date": "2025 / 12 / 30",
+        "events": [
+          { "time": "After Fajr Prayer", "title": "Reflections on Surah Maryam", "speaker": "Dr. Muhammad Azzam", "icon": "BookOpen" },
+          { "time": "After Dhuhr Prayer", "title": "Methodology of Reception and Inference Course", "speaker": "Dr. Abdul Qadir Hussein & Sheikh Muhammad Al-Juhani", "icon": "Award" },
+          { "time": "After Asr Prayer", "title": "The Visit, Kiswa, and Asr Adhkar", "speaker": "Sheikhs and Scholars", "icon": "Star" },
+          { "time": "After Maghrib Prayer", "title": "Al-Khatmi Al-Mirghani & Karama", "speaker": "Sheikh Awn Al-Qaddoumi", "icon": "Sparkles" }
+        ]
+      },
+      "day2": {
+        "day": "Wednesday",
+        "date": "2025 / 12 / 31",
+        "events": [
+          { "time": "After Fajr Prayer", "title": "Reflections on Surah Maryam", "speaker": "Dr. Muhammad Azzam", "icon": "BookOpen" },
+          { "time": "10:00 AM", "title": "Second Scientific Conference", "speaker": "First Session", "icon": "Users" },
+          { "time": "After Dhuhr Prayer", "title": "Q&A Session", "speaker": "Sheikh Awn Al-Qaddoumi", "icon": "Coffee" },
+          { "time": "03:15 PM", "title": "Second Session of the Scientific Conference", "speaker": "Economics of Prophethood", "icon": "Users" },
+          { "time": "After Maghrib Prayer", "title": "Mawlid Al-Barzanji & Scholars' Discussions", "speaker": "Spiritual Night", "icon": "Sparkles" }
+        ]
+      },
+      "day3": {
+        "day": "Thursday",
+        "date": "2026 / 01 / 01",
+        "events": [
+          { "time": "After Fajr Prayer", "title": "Reflections on Surah Maryam", "speaker": "Dr. Muhammad Azzam", "icon": "BookOpen" },
+          { "time": "10:00 AM", "title": "Course on Landmarks of the Muhammadan Call", "speaker": "Dr. Jihad Al-Kalouti & Eng. Munther Misk", "icon": "Award" },
+          { "time": "After Asr Prayer", "title": "Season Dialogue on the Observatory Message", "speaker": "Sheikh Awn Al-Qaddoumi", "icon": "MapPin" },
+          { "time": "After Maghrib Prayer", "title": "Reading Al-Burda Al-Sharifa & Scholars' Discussions", "speaker": "Season Closing", "icon": "Sparkles" }
+        ]
+      }
+    },
+    "sessions": {
+      "session1": {
+        "title": "First Session: Economics of Prophethood",
+        "presenterLabel": "Session Presenter",
+        "presenter": "Sheikh Ilham Mawlana Akbar",
+        "time": "From 10:00 AM to 01:00 PM",
+        "papers": [
+          { "title": "Prophetic Economy in the Quran and Sunnah", "speakers": "Dr. Abdul Qadir Al-Hussein & Asmater Mahmoud" },
+          { "title": "Economics of Migration in the Early Muslim Hijra", "speakers": "Mr. Muhammad Saeed & Eng. Munther Misk" },
+          { "title": "Alternatives to Prophetic Economy in the Pure Era", "speakers": "Dr. Jihad Al-Kalouti & Dr. Abdul Hamid Soumia" }
+        ]
+      },
+      "session2": {
+        "title": "Second Session: Horizons and Applications",
+        "presenterLabel": "Session Presenter",
+        "presenter": "Sheikh Abdul Halim Rais",
+        "time": "From 03:15 PM to 06:15 PM",
+        "papers": [
+          { "title": "Jurisprudential Alternatives in Financial Transactions", "speakers": "Sheikh Muhammad Al-Juhani & Sheikh Muhammad Qabul" },
+          { "title": "Minerals and Currencies Before the Hour", "speakers": "Dr. Muhammad Azzam & Sheikh Elias" },
+          { "title": "Abyssinia, Land of Truth: Practical Horizons for Contemporary Economy", "speakers": "Eng. Zaid Al-Khatib & Mr. Suhail Yusuf" }
+        ]
+      }
+    }
+  }
+}
